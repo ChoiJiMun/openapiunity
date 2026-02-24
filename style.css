@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width:800px;
+    padding: 20px;
+}
+
+.content-box {
+    background-color: white;
+    border: 2px solid #000;
+    padding: 60px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.icon-container {
+    margin-bottom: 20px;
+}
+
+.warning-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    /*border: 2px solid #000;*/
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #FF2F99;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.notice-text {
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.notice-text p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.notice-text strong {
+    color: #000;
+    font-weight: bold;
+}
+
+.uplus-btn {
+    display: inline-block;
+    background-color: #FF2F99;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.uplus-btn:hover {
+    background-color: #ce1474;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(255, 107, 53, 0.3);
+}
+
+@media (max-width: 768px) {
+    .content-box {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+    
+    .notice-text p {
+        font-size: 14px;
+    }
+    
+    .uplus-btn {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+}
